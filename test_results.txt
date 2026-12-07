@@ -1,0 +1,16 @@
+test_bad_metadata (test_support.Tests.test_bad_metadata) ... ok
+test_certificate (test_support.Tests.test_certificate) ... ok
+test_dataset (test_support.Tests.test_dataset) ... ok
+test_missing_conflict (test_support.Tests.test_missing_conflict) ... ok
+test_payment (test_support.Tests.test_payment) ... ok
+test_pilot (test_support.Tests.test_pilot) ... ok
+test_price (test_support.Tests.test_price) ... ok
+test_qa_regressions (test_support.Tests.test_qa_regressions) ... ok
+test_refund (test_support.Tests.test_refund) ... ok
+test_stop (test_support.Tests.test_stop) ... ok
+test_validator (test_support.Tests.test_validator) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.030s
+
+OK
